@@ -4,6 +4,22 @@
 
 [옵션과 기호 사전](study/symbols.md) · [재실습 요약](study/quick.md)
 
+**이번 목표** · 프로그램이 느려지거나 멈췄을 때, 같은 실행에서 모은 수치와 기록으로 원인을 좁히고 설정을 바꾼 전후를 설명한다. 처음이라면 아래 여섯 단계는 입력 없이 읽고 풀 수 있다.
+
+## STEP 0 · 첫 명령 전에 알아둘 것
+
+[STEP 0-1 터미널과 셸 · 어디에 입력할까?](study/00-basics.md#s0-1)
+
+[STEP 0-2 경로와 권한 · 파일이 있는데 왜 안 열릴까?](study/00-basics.md#s0-2)
+
+[STEP 0-3 변수와 인자 · 입력한 한 줄은 누가 읽을까?](study/00-basics.md#s0-3)
+
+[STEP 0-4 IP·TCP·포트 · 연결과 응답은 어떻게 다를까?](study/00-basics.md#s0-4)
+
+[STEP 0-5 프로세스·스레드 · 살아 있으면 일하고 있을까?](study/00-basics.md#s0-5)
+
+[STEP 0-6 CPU·메모리 · 숫자의 기준부터 읽기](study/00-basics.md#s0-6)
+
 ## 실행 준비
 
 [STEP 1-1 계정·CPU 종류·현재 위치와 파일 확인](study/01-setup.md#s1-1)
