@@ -1,8 +1,60 @@
 # B4-2 · 컴퓨터가 갑자기 느려지거나 멈췄을 때
 
-**B4-1을 마쳤다면** · [이전 관제의 측정 대상 확인](monitor.md#s2-3) → [PID별 기록 방법](monitor.md#s2-4) → [스크립트 한 줄씩 읽기](monitor.md#s2-5)
+[명령어 사전](commands.md) · [옵션과 기호](symbols.md) · [재실습 요약](quick.md) · [복습 14문제](09-quiz.md)
 
-**지금 터미널이 없다면** · [메모리 로그 풀이](cases.md#s3-2) · [CPU 로그 풀이](cases.md#s4-2) · [교착 로그 풀이](cases.md#s5-3) · [명령어 22개 사전](commands.md)
+## 실행 준비
+
+[STEP 1-1 계정·CPU 종류·현재 위치와 파일 확인](01-setup.md#s1-1)
+
+[STEP 1-2 실행 권한과 경로·따옴표 읽기](01-setup.md#s1-2)
+
+[STEP 1-3 환경변수 설정과 폴더 만들기](01-setup.md#s1-3)
+
+[STEP 1-4 키·로그 권한과 포트 확인 후 앱 실행](01-setup.md#s1-4)
+
+## 프로세스와 로그 관찰
+
+[STEP 2-1 앱의 PID 찾기와 ps 출력 읽기](02-observe.md#s2-1)
+
+[STEP 2-2 top으로 CPU 급등과 스레드 대기 비교](02-observe.md#s2-2)
+
+[STEP 2-3 B4-1 관제와 대상 프로세스 구분](monitor.md#s2-3)
+
+[STEP 2-4 관제 실행과 로그 저장 기호 읽기](monitor.md#s2-4)
+
+[STEP 2-5 관제 출력과 모의 시험 결과 확인](monitor.md#s2-5)
+
+## 관제 스크립트 한 줄씩 읽기
+
+[STEP 2-6 스크립트 실행 인자와 숫자 검사](script.md#s2-6)
+
+[STEP 2-7 반복문과 명령 치환으로 표본 수집](script.md#s2-7)
+
+[STEP 2-8 한 행 분해와 PID 재사용 검사](script.md#s2-8)
+
+[STEP 2-9 출력 형식과 반복 종료 조건 확인](script.md#s2-9)
+
+## 장애 분석과 보너스
+
+[STEP 3-1 메모리 증가와 보호 종료 확인](03-memory.md#s3-1)
+
+[STEP 3-2 메모리 한도 변경 전후 로그 풀이](cases.md#s3-2)
+
+[STEP 4-1 대상 CPU 급등과 Watchdog 확인](04-cpu.md#s4-1)
+
+[STEP 4-2 CPU 평균과 순간 사용률 구분](cases.md#s4-2)
+
+[STEP 5-1 PID 생존과 스레드 정체 확인](05-lock.md#s5-1)
+
+[STEP 5-2 순환 대기 추론과 회피 실험](05-lock.md#s5-2)
+
+[STEP 5-3 마지막 네 줄로 락 대기 관계 그리기](cases.md#s5-3)
+
+[STEP 6-1 워커 순서로 스케줄링 추론](06-schedule.md#s6-1)
+
+---
+
+## 증상부터 찾기
 
 **첫 질문은 “그 프로그램이 아직 살아 있나?”다.** 같은 무응답이라도 종료됐다면 마지막 종료 로그를, 살아 있다면 작업이 앞으로 나아가는지 확인한다.
 
